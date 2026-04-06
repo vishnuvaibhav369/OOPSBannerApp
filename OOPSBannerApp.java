@@ -1,28 +1,16 @@
- dev
-public class OOPSBanner {
-public static void main(String[]args) {
-System.out.println(" *****    *****    *****    ***** ");
-System.out.println("*     *  *     *  *     *  *     *");
-System.out.println("*     *  *     *  *     *  *      ");
-System.out.println("*     *  *     *  ******    *****  ");
-System.out.println("*     *  *     *  *              *");
-System.out.println("*     *  *     *  *        *     *");
-System.out.println(" *****    *****   *         ***** ");
-}
-=======
-public class OOPSBannerApp {
-
+public class BannerApp {
     public static void main(String[] args) {
-        String[] bannerLines = {
-            String.join("", "  *****  ", "  *****  ", "  *****  ", "  *****  "),
-            String.join("", " *     * ", " *     * ", "  *    * ", " *       "),
-			String.join("", " *     * ", " *     * ", "  *    * ", " *       "),
-            String.join("", " *     * ", " *     * ", "  *****  ", "  *****  "),
-            String.join("", " *     * ", " *     * ", "  *      ", "       * "),
-			String.join("", " *     * ", " *     * ", "  *      ", "       * "),
-            String.join("", "  *****  ", "  *****  ", "  *      ", "  *****  ")
+
+        // Array declaration + initialization using String.join()
+        String[] banner = {
+                String.join("", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*"),
+                String.join("", "*", " ", "W", "E", "L", "C", "O", "M", "E", " ", "*"),
+                String.join("", "*", " ", "T", "O", " ", "J", "A", "V", "A", " ", "*"),
+                String.join("", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*")
         };
-        for (String line : bannerLines) {
+
+        // Display banner using enhanced for loop
+        for (String line : banner) {
             System.out.println(line);
         }
     }
